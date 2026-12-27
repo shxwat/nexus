@@ -1,0 +1,17 @@
+.env
+*.env.local
+
+# notes
+*.md
+docs/
+
+backend/bin/
+*.test
+coverage.out
+
+node_modules/
+dist/
+
+.DS_Store
+.idea/
+.vscode/
